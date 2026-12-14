@@ -1,0 +1,64 @@
+import java.util.Scanner;                       //importando biblioteca
+
+public class RascunhoBase {                     //Rascunho de uma estrutura principal.
+    public static void main(String[] args){
+
+                                                //Saida de dados
+        System.out.println("Testando a saída de dados com JAVA!");
+
+                                                //Saída de dados formatada
+        var algo = "olá";
+        System.out.printf("%s\n",algo);
+
+                                             //captura de dados.
+        var capture = new Scanner(System.in); // Captura iniciada.
+        System.out.print("Digite algo:");
+
+        var idade = capture.nextInt();
+        System.out.print(idade);
+
+        capture.close();                     // Captura finalizada.
+
+    }
+
+}
+
+// Estrutura condicional em Java{Comdiconal com essa expressão se encaixa melhor em condições mais complexas}
+...
+    if(condição){
+        Retorno
+    } else if(condição){
+        retorno
+    }else{
+        retorno
+    }
+
+// Switch case {Condicional com essa expressão se encaixa melhor em condições exatas}
+...
+    switch (string) {
+        case value:
+            
+            break;
+
+        default:
+            break;
+    }
+//Estruturas de repetições com "for"
+            // conta de 1 a 10
+
+//           1°   -    2°    -   4°   Passos de execução do "for".
+    for(var num = 1; num < 10; num++){
+            System.out.print(num);  <-  3°
+        }
+
+//Estrutura de repetição com "While"
+        ...
+        var capture = new Scanner(System.in);
+        var nome = "";
+        while (!nome.equals("exit")) {
+            System.out.print("Digite um nome:");
+            nome = capture.next();
+        }
+        capture.close(); 
+        ...
+    

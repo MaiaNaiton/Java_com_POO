@@ -1,0 +1,239 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Aula5_abrirConta",
+            "request": "launch",
+            "mainClass": "exe_dio.Guanabara.Aula5_abrirConta",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "Aula5_Main",
+            "request": "launch",
+            "mainClass": "exe_dio.Guanabara.Aula5_Main",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "MainCarro",
+            "request": "launch",
+            "mainClass": "exe_dio.Desafio06.MainCarro",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "Aula4v2B",
+            "request": "launch",
+            "mainClass": "exe_dio.Guanabara.Aula4v2B",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "Aula4B",
+            "request": "launch",
+            "mainClass": "exe_dio.Guanabara.Aula4B",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "exe_dio.Desafio06.Main",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "Aula2B",
+            "request": "launch",
+            "mainClass": "exe_dio.Guanabara.Aula2B",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "AcessoBanco",
+            "request": "launch",
+            "mainClass": "exe_dio.Desafio06.AcessoBanco",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "menu",
+            "request": "launch",
+            "mainClass": "exe_dio.Desafio06.menu",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "SwitchCase",
+            "request": "launch",
+            "mainClass": "SwitchCase",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "Aula3B",
+            "request": "launch",
+            "mainClass": "exe_dio.POO.Aula3B",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "MotosB",
+            "request": "launch",
+            "mainClass": "exe_dio.POO.MotosB",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "Aula2B",
+            "request": "launch",
+            "mainClass": "exe_dio.POO.Aula2B",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "PrincipalMotos",
+            "request": "launch",
+            "mainClass": "exe_dio.POO.PrincipalMotos",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "poo",
+            "request": "launch",
+            "mainClass": "exe_dio.POO.poo",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "Desafio5",
+            "request": "launch",
+            "mainClass": "exe_dio.Desafio5",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "Desafio1",
+            "request": "launch",
+            "mainClass": "exe_dio.Desafio1",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "Bit_a_bit",
+            "request": "launch",
+            "mainClass": "Bit_a_bit",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "teste",
+            "request": "launch",
+            "mainClass": "test.teste",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "Desafio5",
+            "request": "launch",
+            "mainClass": "Desafio5",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "Desafio4v3",
+            "request": "launch",
+            "mainClass": "Desafio4v3",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "Desafio4v2",
+            "request": "launch",
+            "mainClass": "Desafio4v2",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "Desafio4",
+            "request": "launch",
+            "mainClass": "Desafio4",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "Desafio3",
+            "request": "launch",
+            "mainClass": "Desafio3",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "Desafio2",
+            "request": "launch",
+            "mainClass": "Desafio2",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "Desafio1",
+            "request": "launch",
+            "mainClass": "Desafio1",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "exerc_7v2",
+            "request": "launch",
+            "mainClass": "exerc_7v2",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "exerc_7",
+            "request": "launch",
+            "mainClass": "exerc_7",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "exerc_6",
+            "request": "launch",
+            "mainClass": "exerc_6",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "exerc_5",
+            "request": "launch",
+            "mainClass": "exerc_5",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "loop",
+            "request": "launch",
+            "mainClass": "loop",
+            "projectName": "dio_95066dd5"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}",
+            "args": "21 Java"
+        },
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "App",
+            "projectName": "dio_95066dd5"
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+/*
+Vou usar esse script para colcoar em prática conceitos de abstração da Programação orientada a objeto.
+vou usar como referência um objeto.
+Objeto = caneta.
+Pilares de objeto:
+    Atributos, método, e estado
+
+Pergundas a se fazer sobre o objeto:
+1° o que tem?(partes da caneta) = Atributos.
+    modelo, cor, ponta, tampa.
+
+2° o que faz?(Para que a caneta serve) = Método.
+    Rabisca,escreve.
+
+3° como está?(Estado da caneta) = Estado.
+    carga de tinta. Mais informações descritas no caderno.
+    
+    */
