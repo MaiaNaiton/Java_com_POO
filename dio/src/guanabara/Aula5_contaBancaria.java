@@ -14,8 +14,7 @@ public class Aula5_contaBancaria {
     private static  final double TAXA_MENSAL = 20;
     private  boolean taxaStatus;
     private boolean statusC;
-    private double saldo = 100;
-
+    private double saldo = 10;
 
     //Liberando leitura e modificação para a classe main do programa.
     public boolean getStatus(){
@@ -42,24 +41,10 @@ public class Aula5_contaBancaria {
         this.dono = capture.next();
         System.out.print("Tipo de conta: ");
         this.tipoConta = capture.next();
-        statusC = true;
-        numConta = 1;
-        saldo = 00;
-        taxaStatus = true;
-
-    }
-
-    /*Para q haja diferenciação entre o atrubuto e o método:
-        atrubuto = statusC
-        método = status
-     */
-    void status(){  
-        System.out.println("\nConta n°: "+this.numConta);
-        System.out.println("Nome: "+this.dono);
 
         if(!tipoConta.equalsIgnoreCase("CP") && !tipoConta.equalsIgnoreCase("CC")){
-        System.out.println("Escolha:\nCP = conta polpança\nCC = conta corrente");
-    }
+            System.out.println("Opção inválida");
+        }
         else if(tipoConta.equalsIgnoreCase("CP")){
             tipoConta = "CP";
             saldo += 150;
@@ -72,8 +57,26 @@ public class Aula5_contaBancaria {
             }
             
         System.out.println("Saldo: "+this.saldo);
-    }
+        statusC = true;
+        numConta = 1;
+        taxaStatus = true;      }
 
+    /*Para q haja diferenciação entre o atrubuto e o método:
+        atrubuto = statusC
+        método = status
+     */
+    public void status(){
+        if (statusC == true){
+            System.out.println("conta Ativa");
+        }
+        else{
+            System.out.println("conta inexistente");
+        }
+    /*  System.out.println("\nConta n°: "+this.numConta);
+        System.out.println("Nome: "+this.dono);
+        System.out.println("Saldo:"+this.saldo);
+        System.out.println("Status: ");*/
+    }
 
     public void deposito(){
 
@@ -84,7 +87,7 @@ public class Aula5_contaBancaria {
         }
         else{
             System.out.println("\nConta inválida");
-        }
+        }       
     }
 
     public void sacar(){
@@ -97,22 +100,25 @@ public class Aula5_contaBancaria {
         }
     }
 
+
     public void mensalidade(){
         System.out.print("\nPagar mensalidade[y/n]: ");
         var pago = capture.next();
-        if(pago.equalsIgnoreCase("y")){
+        if(!pago.equalsIgnoreCase("Y") && !pago.equalsIgnoreCase("N")){
+            System.out.println("Opção inválida");
+        }
+        else if (pago.equalsIgnoreCase("N")){
+            taxaStatus = false;
+            System.out.println("Taxa pendente");
+        }
+        else if (saldo < TAXA_MENSAL){
+            System.out.println("Saldo insufuciente!");
+        }
+        else if (pago.equalsIgnoreCase("Y")){
             taxaStatus = true;
             this.saldo -= TAXA_MENSAL;
-            System.out.println("Taxa mensal paga com sucesso");
+            System.out.println("Mensalidade paga");
         }
-        else if(pago.equalsIgnoreCase("n")){
-            taxaStatus = false;
-            System.out.println("Taxa mensal pendente");
-        }
-        else{
-            System.out.println("Opção inválida!");
-        }
-
     }
 
     void fecharConta(){
@@ -123,5 +129,6 @@ public class Aula5_contaBancaria {
             statusC = false;
         }
     }
+
 
 }
