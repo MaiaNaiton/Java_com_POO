@@ -1,4 +1,4 @@
-package exe_dio.Guanabara;
+package guanabara;
 //Se quero trabalhar com classe usando o método construtor
 // Nesse aqui eu estarei utilizando o método construtor
 

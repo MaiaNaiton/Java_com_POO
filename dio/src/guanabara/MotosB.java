@@ -1,5 +1,5 @@
 //Exercício de criação de "class"
-package exe_dio.Guanabara;
+package guanabara;
 /*   Rascunho:
         String fabricante;
         String modelo;

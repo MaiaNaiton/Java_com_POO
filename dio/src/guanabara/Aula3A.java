@@ -1,31 +1,35 @@
 //Exercício de criação de "class"
-package exe_dio.Guanabara;
+//Continuação da aula 2
+
+package guanabara;
 
 //As classes são usadas como modelos/formas de um objeto.
 //Definição de classe/Configuração do objeto.
-
                 // 5 atributos
-public class Aula2A {
-    String modelo;
-    String cor;
-    float ponta;
-    int carga;
-    boolean tampada;
+public class Aula3A {
+    public String modelo;
+    public String cor;
+    private float ponta;
+    protected int carga;
+    protected boolean tampada;
                 // 3 métodos
-    void status(){
-        System.out.print("__________________\n");
+    public void status(){ // Informações que o terminal imprime
+        System.out.print("=================\n");
         System.out.println("Uma caneta");
         System.out.println("Modelo:"+ this.modelo);
         System.out.println("Cor:"+ this.cor);
         System.out.println("Carga:"+ this.carga);
         System.out.println("Ponta:"+ this.ponta);
-        System.out.println("Está tampada?"+ this.tampada);
-        System.out.print("___________________\n");
+        System.out.println("Está tampada? "+ this.tampada);
+        System.out.print("=================\n");
     }
-    void tampa(){
+    protected void tampada(){
         this.tampada = true;
     }
-    void rabiscar(){
+    protected void destampada(){
+        this.tampada = false;
+    }
+    public void rabiscar(){
         if(this.tampada == true){
             System.out.println("Erro, a caneta está tampada!");
         }

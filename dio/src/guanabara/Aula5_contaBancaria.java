@@ -1,5 +1,5 @@
 //Classe da conta bancária
-package exe_dio.Guanabara;
+package guanabara;
 import java.util.Scanner;
 
 

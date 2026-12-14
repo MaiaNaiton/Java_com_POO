@@ -1,4 +1,4 @@
-package exe_dio.Guanabara;
+package guanabara;
 
 public class Aula5_abrirConta {
     public static void main(String[] args){

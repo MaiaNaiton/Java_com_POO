@@ -1,5 +1,5 @@
 //Exercício de criação de "class"
-package exe_dio.Guanabara;
+package guanabara;
 //Motos e suas características 
 
 public class MotosA { // 6 atributos

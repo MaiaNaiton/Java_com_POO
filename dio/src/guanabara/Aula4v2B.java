@@ -1,4 +1,4 @@
-package exe_dio.Guanabara;
+package guanabara;
 
 public class Aula4v2B {
 // ustilizar classes dá um pouco mais de trabalho para construir as classes, más depois da classe pronta, pode se criar quantas canetas(objetos) quiser.

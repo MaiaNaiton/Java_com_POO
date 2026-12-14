@@ -8,14 +8,14 @@
             "type": "java",
             "name": "Aula5_abrirConta",
             "request": "launch",
-            "mainClass": "exe_dio.Guanabara.Aula5_abrirConta",
+            "mainClass": "guanabara.Aula5_abrirConta",
             "projectName": "dio_95066dd5"
         },
         {
             "type": "java",
             "name": "Aula5_Main",
             "request": "launch",
-            "mainClass": "exe_dio.Guanabara.Aula5_Main",
+            "mainClass": "guanabara.Aula5_Main",
             "projectName": "dio_95066dd5"
         },
         {
@@ -29,14 +29,14 @@
             "type": "java",
             "name": "Aula4v2B",
             "request": "launch",
-            "mainClass": "exe_dio.Guanabara.Aula4v2B",
+            "mainClass": "guanabara.Aula4v2B",
             "projectName": "dio_95066dd5"
         },
         {
             "type": "java",
             "name": "Aula4B",
             "request": "launch",
-            "mainClass": "exe_dio.Guanabara.Aula4B",
+            "mainClass": "guanabara.Aula4B",
             "projectName": "dio_95066dd5"
         },
         {
@@ -50,7 +50,7 @@
             "type": "java",
             "name": "Aula2B",
             "request": "launch",
-            "mainClass": "exe_dio.Guanabara.Aula2B",
+            "mainClass": "guanabara.Aula2B",
             "projectName": "dio_95066dd5"
         },
         {

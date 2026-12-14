@@ -1,5 +1,5 @@
 //Exercício de criação de "class"
-package exe_dio.Guanabara;
+package guanabara;
 //Programa base, método principal/executável
 public class Aula2B {
     public static void main(String[] args){

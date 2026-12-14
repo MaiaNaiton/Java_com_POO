@@ -1,4 +1,4 @@
-package exe_dio.Guanabara;
+package guanabara;
 //Aula 3 - Configurando visibilidade de atributo e método.
 
 public class Aula3B {

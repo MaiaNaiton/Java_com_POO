@@ -1,4 +1,4 @@
-package exe_dio.Guanabara;
+package guanabara;
 
 /*    tipos de chamada de atributo:
     a1.setModelo("JavaModelo"); Método de acesso "set".

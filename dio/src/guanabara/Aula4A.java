@@ -1,4 +1,4 @@
-package exe_dio.Guanabara;
+package guanabara;
 
 //Classe do programa
 public class Aula4A {
