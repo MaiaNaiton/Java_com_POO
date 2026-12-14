@@ -1,9 +1,0 @@
-Métodos get e set para trabalhar com atributos private.
-
-Você precisa criar essas linhas porque o modificador private tranca o atributo dentro da própria classe, 
-impedindo que qualquer outro arquivo leia ou modifique essa variável diretamente. 
-
-Os métodos get e set funcionam como uma recepção controlada: eles continuam públicos, 
-mas permitem que você crie regras de segurança antes de liberar ou alterar o dado.
-Se você deixasse o atributo public, 
-qualquer parte do seu programa poderia colocar valores inválidos nele sem você perceber. 
