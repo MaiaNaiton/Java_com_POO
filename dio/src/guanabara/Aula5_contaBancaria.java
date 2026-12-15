@@ -59,7 +59,8 @@ public class Aula5_contaBancaria {
         System.out.println("Saldo: "+this.saldo);
         statusC = true;
         numConta = 1;
-        taxaStatus = true;      }
+        taxaStatus = true;      
+    }
 
     /*Para q haja diferenciação entre o atrubuto e o método:
         atrubuto = statusC
@@ -99,7 +100,6 @@ public class Aula5_contaBancaria {
             System.out.println("\nConta inválida!");
         }
     }
-
 
     public void mensalidade(){
         System.out.print("\nPagar mensalidade[y/n]: ");
